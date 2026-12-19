@@ -14,9 +14,7 @@ Hoje construo APIs e aplicações com **C#, ASP.NET Core, Entity Framework, SQL 
 | Projeto | O que é | Stack |
 |---|---|---|
 | [HomeExpenses](https://github.com/TmFioravanti/HomeExpenses) | Controle de gastos com regras de negócio, resumo por pessoa e Swagger | ASP.NET Core 8 · EF Core · SQLite · React · TypeScript |
-| [teste-tecnico-backend-dotnet](https://github.com/TmFioravanti/teste-tecnico-backend-dotnet) | Teste técnico para back-end .NET júnior: algoritmos, SQL, procedure e API de orçamentos | C# · .NET · SQL Server |
 | [ImaPayAPI](https://github.com/TmFioravanti/ImaPayAPI) | API de fintech feita em equipe no bootcamp SharpCoders (Imã Tech) | ASP.NET Core · MySQL · arquitetura em camadas |
-| [GDASH Weather Intelligence](https://github.com/TmFioravanti/Gdash-Desafio-WeatherInteligence) | Plataforma distribuída de dados climáticos com mensageria | NestJS · RabbitMQ · MongoDB · Go · Python · React |
 
 ---
 
